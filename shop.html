@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the ZERAVANT handbag collection: Statement Shoulder and Signature Top-Handle styles.">
+    <title>Shop the Collection | ZERAVANT</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        <p>DISCOVER THE WORLD OF ZERAVANT</p>
+    </div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">ZERAVANT</a>
+
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+            <div class="nav-side nav-left">
+                <a href="index.html">Home</a>
+                <a href="shop.html" aria-current="page">Shop</a>
+                <a href="categories.html">Categories</a>
+            </div>
+            <div class="nav-side nav-right">
+                <a href="about.html">About</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <div class="header-actions">
+            <button class="search-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+            </button>
+            <a href="#wishlist" class="wishlist-button" aria-label="Wishlist and favourites" aria-controls="wishlist" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"></path>
+                </svg>
+            </a>
+            <a href="cart.html" class="bag-button" aria-label="Shopping bag, 0 items">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 8h14l1 13H4L5 8Z"></path>
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                </svg>
+                <span class="bag-count" aria-hidden="true" hidden>0</span>
+                <span class="bag-label">Bag (0)</span>
+            </a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="shop-page">
+        <section class="shop-hero" aria-labelledby="shop-hero-title">
+            <div class="shop-hero-image">
+                <img src="assets/images/shophero.png" alt="ZERAVANT signature handbag campaign">
+            </div>
+            <div class="shop-hero-copy">
+                <p class="shop-eyebrow">THE ZERAVANT COLLECTION</p>
+                <h1 id="shop-hero-title">Shop Our<br>Collection</h1>
+                <p>Timeless designs. Distinctive expression.</p>
+                <a class="shop-collection-reset" href="shop.html#shop-catalogue" hidden>← All Bags</a>
+            </div>
+        </section>
+
+        <section class="shop-catalogue" id="shop-catalogue" aria-label="Shop the collection">
+            <div class="shop-toolbar">
+                <button class="shop-filter-toggle" type="button" aria-expanded="false" aria-controls="shop-filters">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <path d="M4 6h16M7 12h10m-7 6h4"></path>
+                    </svg>
+                    Filters
+                </button>
+                <p class="shop-result-count" aria-live="polite">Showing 12 products</p>
+                <div class="shop-toolbar-actions">
+                    <label class="shop-sort-label" for="shop-sort">Sort by</label>
+                    <select id="shop-sort" class="shop-sort">
+                        <option value="featured">Featured</option>
+                        <option value="newest">Newest</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                    <div class="shop-view-controls" role="group" aria-label="Product layout">
+                        <button class="shop-view-button is-active" type="button" data-view="grid" aria-label="Grid view" aria-pressed="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                                <rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect>
+                                <rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect>
+                            </svg>
+                        </button>
+                        <button class="shop-view-button" type="button" data-view="list" aria-label="List view" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                                <path d="M8 5h13M8 12h13M8 19h13"></path><path d="M3 5h.01M3 12h.01M3 19h.01"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-catalogue-layout">
+                <div class="shop-filter-backdrop" hidden></div>
+                <aside class="shop-filters" id="shop-filters" aria-label="Product filters">
+                    <div class="shop-filter-heading">
+                        <h2>Filters</h2>
+                        <button class="shop-filter-close" type="button" aria-label="Close filters">×</button>
+                    </div>
+
+                    <fieldset class="shop-filter-group">
+                        <legend>Bag Style</legend>
+                        <label><input type="radio" name="bag-style" value="all" checked><span>All Bags</span></label>
+                        <label><input type="radio" name="bag-style" value="shoulder"><span>Statement Shoulder</span></label>
+                        <label><input type="radio" name="bag-style" value="top-handle"><span>Signature Top-Handle</span></label>
+                    </fieldset>
+
+                    <fieldset class="shop-filter-group shop-colour-filter">
+                        <legend>Colour</legend>
+                        <label><input type="checkbox" name="colour" value="Black"><span>Black</span></label>
+                        <label><input type="checkbox" name="colour" value="White"><span>White</span></label>
+                        <label><input type="checkbox" name="colour" value="Brown"><span>Brown</span></label>
+                        <label><input type="checkbox" name="colour" value="Lavender"><span>Lavender</span></label>
+                        <label><input type="checkbox" name="colour" value="Deep Purple"><span>Deep Purple</span></label>
+                        <label><input type="checkbox" name="colour" value="Pink"><span>Pink</span></label>
+                        <label><input type="checkbox" name="colour" value="Wine"><span>Wine</span></label>
+                    </fieldset>
+
+                    <fieldset class="shop-filter-group">
+                        <legend>Price</legend>
+                        <label><input type="checkbox" name="price" value="under-100"><span>Under ₦100,000</span></label>
+                        <label><input type="checkbox" name="price" value="100-149999"><span>₦100,000–₦149,999</span></label>
+                        <label><input type="checkbox" name="price" value="150-200"><span>₦150,000–₦200,000</span></label>
+                    </fieldset>
+
+                    <fieldset class="shop-filter-group shop-availability-filter">
+                        <legend>Availability</legend>
+                        <label><input type="checkbox" name="availability" value="in-stock"><span>In Stock Only</span></label>
+                        <p class="shop-availability-note" hidden>Stock information is not available.</p>
+                    </fieldset>
+
+                    <div class="shop-filter-actions">
+                        <button class="shop-apply-filters" type="button">Apply Filters</button>
+                        <button class="shop-clear-filters" type="button">Clear All</button>
+                    </div>
+                </aside>
+
+                <div class="shop-product-area">
+                    <div class="shop-product-grid" data-view="grid" aria-live="polite"></div>
+                    <div class="shop-empty-state" hidden>
+                        <p>No products found. Try adjusting your filters.</p>
+                        <button class="shop-empty-clear" type="button">Clear Filters</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-newsletter" aria-labelledby="shop-newsletter-title">
+            <div class="shop-newsletter-image">
+                <img src="assets/images/newsletter.png" alt="ZERAVANT Signature Top-Handle handbag in black">
+            </div>
+            <div class="shop-newsletter-content">
+                <p class="shop-eyebrow">STAY CONNECTED</p>
+                <h2 id="shop-newsletter-title">A World of <span>ZERAVANT.</span></h2>
+                <p>Be the first to discover new collections, brand stories and exclusive updates from ZERAVANT.</p>
+                <form class="shop-newsletter-form">
+                    <label class="visually-hidden" for="shop-newsletter-email">Your email address</label>
+                    <input id="shop-newsletter-email" type="email" placeholder="Your email address" autocomplete="email" required>
+                    <button type="submit">Subscribe <span aria-hidden="true">↗</span></button>
+                </form>
+                <p class="shop-newsletter-note">Your details stay private. This form is not connected to a mailing service.</p>
+                <p class="shop-newsletter-status" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <div class="shop-wishlist-backdrop" hidden></div>
+    <aside class="shop-wishlist-panel" id="wishlist" aria-label="Your wishlist" aria-hidden="true" hidden>
+        <div class="shop-cart-heading">
+            <h2>Wishlist <span class="shop-wishlist-count">(0)</span></h2>
+            <button type="button" class="shop-wishlist-close" aria-label="Close wishlist">×</button>
+        </div>
+        <div class="shop-wishlist-items"></div>
+    </aside>
+    <div class="shop-cart-backdrop" hidden></div>
+    <aside class="shop-cart-panel" id="cart" aria-label="Shopping bag" aria-hidden="true" hidden>
+        <div class="shop-cart-heading">
+            <h2>Your Bag <span class="shop-cart-count">(0)</span></h2>
+            <button type="button" class="shop-cart-close" aria-label="Close shopping bag">×</button>
+        </div>
+        <div class="shop-cart-items"></div>
+        <p class="shop-cart-note">Checkout is not available on this page.</p>
+    </aside>
+    <p class="shop-toast" role="status" aria-live="polite"></p>
+
+    <footer class="zeravant-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">ZERAVANT</a>
+                <p>
+                    Distinctive handbags. Timeless expression.
+                    Discover the art of carrying elegance.
+                </p>
+            </div>
+            <div class="footer-column">
+                <h3>EXPLORE</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop All Bags</a>
+                <a href="shop.html?style=top-handle#shop-catalogue">Signature Top-Handle</a>
+                <a href="shop.html?style=shoulder#shop-catalogue">Statement Shoulder</a>
+            </div>
+            <div class="footer-column">
+                <h3>THE BRAND</h3>
+                <a href="about.html">Our Story</a>
+                <a href="categories.html">Our Collections</a>
+            </div>
+            <div class="footer-column" id="contact">
+                <h3>ASSISTANCE</h3>
+                <a href="contact.html#contact-details">Contact Us</a>
+                <a href="shipping.html">Shipping Information</a>
+                <a href="returns.html">Returns &amp; Exchanges</a>
+                <a href="contact.html#faq">FAQs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ZERAVANT. ALL RIGHTS RESERVED.</p>
+            <p>THE ART OF CARRYING ELEGANCE.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

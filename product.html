@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the ZERAVANT collection.">
+    <title>ZERAVANT | Product Details</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="announcement-bar">
+        <p>DISCOVER THE WORLD OF ZERAVANT</p>
+    </div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">ZERAVANT</a>
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+            <div class="nav-side nav-left">
+                <a href="index.html">Home</a>
+                <a href="shop.html" aria-current="page">Shop</a>
+                <a href="categories.html">Categories</a>
+            </div>
+            <div class="nav-side nav-right">
+                <a href="about.html">About</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+        <div class="header-actions">
+            <button class="search-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+            </button>
+            <a href="wishlist.html" class="wishlist-button" aria-label="Wishlist and favourites">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"></path>
+                </svg>
+            </a>
+            <a href="cart.html" class="bag-button" aria-label="Shopping bag, 0 items">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 8h14l1 13H4L5 8Z"></path>
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                </svg>
+                <span class="bag-count" aria-hidden="true" hidden>0</span>
+                <span class="bag-label">Bag (0)</span>
+            </a>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main class="product-page">
+        <nav class="product-breadcrumb" aria-label="Breadcrumb">
+            <a href="shop.html">Shop</a><span aria-hidden="true">/</span><span class="product-breadcrumb-current">Product</span>
+        </nav>
+
+        <section class="product-not-found" hidden aria-labelledby="product-not-found-title">
+            <p class="product-eyebrow">THE ZERAVANT COLLECTION</p>
+            <h1 id="product-not-found-title">This piece could not be found.</h1>
+            <p>Explore the collection to discover the ZERAVANT designs.</p>
+            <a href="shop.html" class="product-not-found-link">RETURN TO SHOP</a>
+        </section>
+
+        <article class="product-details-layout" hidden aria-labelledby="product-title">
+            <section class="product-gallery" aria-label="Product gallery">
+                <div class="product-gallery-main">
+                    <img class="product-gallery-image" src="" alt="">
+                    <span class="product-gallery-counter" aria-live="polite"></span>
+                </div>
+                <div class="product-gallery-thumbnails" role="group" aria-label="Product photographs"></div>
+            </section>
+
+            <section class="product-information">
+                <p class="product-eyebrow product-collection-label"></p>
+                <h1 id="product-title"></h1>
+                <p class="product-colour-label"></p>
+                <p class="product-price"></p>
+                <p class="product-description"></p>
+
+                <dl class="product-specifications">
+                    <div><dt>Style</dt><dd class="product-spec-style"></dd></div>
+                    <div><dt>Colour</dt><dd class="product-spec-colour"></dd></div>
+                    <div><dt>Collection</dt><dd>ZERAVANT</dd></div>
+                </dl>
+
+                <section class="product-colourways" aria-labelledby="product-colourways-title">
+                    <div class="product-colourways-heading">
+                        <h2 id="product-colourways-title">Explore Other Colours</h2>
+                        <span class="product-colourways-current"></span>
+                    </div>
+                    <div class="product-colourway-options"></div>
+                </section>
+
+                <div class="product-purchase-controls">
+                    <div class="product-quantity-control" aria-label="Product quantity">
+                        <button class="product-quantity-decrement" type="button" aria-label="Decrease quantity" disabled>−</button>
+                        <output class="product-quantity-value" aria-live="polite">1</output>
+                        <button class="product-quantity-increment" type="button" aria-label="Increase quantity">+</button>
+                    </div>
+                    <button class="product-add-to-bag" type="button">ADD TO BAG</button>
+                    <button class="product-wishlist-button" type="button" aria-pressed="false" aria-label="Add product to wishlist">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <a class="product-whatsapp-link" href="https://wa.me/2347086591026" target="_blank" rel="noopener noreferrer">
+                    Enquire on WhatsApp <span aria-hidden="true">↗</span>
+                </a>
+                <p class="product-action-status" role="status" aria-live="polite"></p>
+            </section>
+        </article>
+
+        <section class="product-related" hidden aria-labelledby="product-related-title">
+            <div class="product-related-heading">
+                <p class="product-eyebrow">DISCOVER MORE</p>
+                <h2 id="product-related-title">You May Also Like</h2>
+            </div>
+            <div class="product-related-grid"></div>
+        </section>
+    </main>
+
+    <footer class="zeravant-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">ZERAVANT</a>
+                <p>Distinctive handbags. Timeless expression. Discover the art of carrying elegance.</p>
+            </div>
+            <div class="footer-column">
+                <h3>EXPLORE</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop All Bags</a>
+                <a href="categories.html">Our Collections</a>
+            </div>
+            <div class="footer-column">
+                <h3>THE BRAND</h3>
+                <a href="about.html">Our Story</a>
+                <a href="wishlist.html">Wishlist</a>
+            </div>
+            <div class="footer-column">
+                <h3>ASSISTANCE</h3>
+                <a href="contact.html">Contact Us</a>
+                <a href="shipping.html">Shipping Information</a>
+                <a href="returns.html">Returns &amp; Exchanges</a>
+                <a href="contact.html#faq">FAQs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ZERAVANT. ALL RIGHTS RESERVED.</p>
+            <p>THE ART OF CARRYING ELEGANCE.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

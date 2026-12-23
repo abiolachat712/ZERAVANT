@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ZERAVANT — Discover distinctive handbags designed for modern elegance.">
+
+    <title>ZERAVANT | Luxury Handbags</title>
+
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+
+    <link rel="preload" as="image" href="assets/images/homepage-campaign-poster.jpg" fetchpriority="high">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>DISCOVER THE WORLD OF ZERAVANT</p>
+    </div>
+
+    <!-- HEADER -->
+    
+<header class="site-header">
+
+    <a href="index.html" class="logo">ZERAVANT</a>
+
+    <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+        <div class="nav-side nav-left">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+        </div>
+        <div class="nav-side nav-right">
+            <a href="about.html">About</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="header-actions">
+        <button class="search-button" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m20 20-4-4"></path>
+            </svg>
+        </button>
+        <a href="wishlist.html" class="wishlist-button" aria-label="Wishlist and favourites">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"></path>
+            </svg>
+        </a>
+        <a href="cart.html" class="bag-button" aria-label="Shopping bag, 0 items">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 8h14l1 13H4L5 8Z"></path>
+                <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+            </svg>
+            <span class="bag-count" aria-hidden="true" hidden>0</span>
+            <span class="bag-label">Bag (0)</span>
+        </a>
+    </div>
+
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+
+<main>
+
+    <!-- CAMPAIGN HERO -->
+    <section class="hero">
+
+        <video class="hero-video" autoplay muted loop playsinline preload="auto"
+               poster="assets/images/homepage-campaign-poster.jpg">
+            <source src="assets/videos/zeravantcampaign.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="hero-eyebrow">THE NEW CAMPAIGN · 2027</p>
+
+            <h1>The Art of<br>Carrying Elegance.</h1>
+
+            <p class="hero-description">
+                Distinctive handbags. Timeless expression.
+            </p>
+
+            <a href="shop.html" class="hero-button">
+                Discover the Collection
+                <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>ZERAVANT — EST. 2026</span>
+        </div>
+
+    </section>
+  
+<!-- CUSTOMER BENEFITS BAR -->
+<section class="customer-benefits">
+    <div class="benefit-item">
+        <i data-lucide="truck"></i>
+        <div>
+            <h4>Nationwide Delivery</h4>
+            <p>Delivery across Nigeria</p>
+        </div>
+    </div>
+
+    <div class="benefit-item">
+        <i data-lucide="shield-check"></i>
+        <div>
+            <h4>Delivery Updates</h4>
+            <p>Order and dispatch updates</p>
+        </div>
+    </div>
+
+    <div class="benefit-item">
+        <i data-lucide="package-check"></i>
+        <div>
+            <h4>7-Day Return Requests</h4>
+            <p>Review our returns policy</p>
+        </div>
+    </div>
+
+    <div class="benefit-item">
+        <i data-lucide="headphones"></i>
+        <div>
+            <h4>Dedicated Support</h4>
+            <p>We're here to help</p>
+        </div>
+    </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section class="new-arrivals" id="new-arrivals">
+
+    <div class="arrivals-heading">
+        <div>
+            <p class="section-eyebrow">THE LATEST FROM ZERAVANT</p>
+            <h2>New <span>Arrivals.</span></h2>
+        </div>
+        <p class="arrivals-note">New expressions of personal style.</p>
+    </div>
+
+    <div class="arrival-products">
+
+        <!-- BROWN BAG -->
+        <div class="arrival-card">
+            <div class="arrival-image">
+                <img class="arrival-product-img"
+                     src="assets/images/browncoach.png"
+                     width="1312" height="1199" loading="lazy" decoding="async"
+                     alt="ZERAVANT brown shoulder bag">
+                <img class="arrival-model-img"
+                     src="assets/images/model1.png"
+                     width="1121" height="1403" loading="lazy" decoding="async"
+                     alt="Model carrying the brown ZERAVANT bag">
+
+                <span class="arrival-label">NEW</span>
+
+                <button class="wishlist-btn" type="button" data-wishlist="statement-shoulder-brown"
+                        aria-label="Add Brown Statement Shoulder to wishlist" aria-pressed="false">
+                    ♡
+                </button>
+            </div>
+
+            <div class="arrival-product-details">
+                <h3>Brown Signature Shoulder Bag</h3>
+                <p class="product-description">
+                    A timeless silhouette with distinctive gold detailing.
+                </p>
+                <div class="product-rating">
+                    <span class="rating-stars">★★★★★</span>
+                    <span class="rating-count">Be the first to review</span>
+                </div>
+                <div class="product-purchase">
+                    <span class="arrival-price">₦100,000</span>
+                    <button class="add-to-bag-btn" type="button" data-add-to-cart="statement-shoulder-brown"
+                            aria-label="Add brown bag to cart">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="1.6"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                            <circle cx="10" cy="21" r="1"/>
+                            <circle cx="18" cy="21" r="1"/>
+                        </svg>
+                    </button>
+                </div>
+                <a class="arrival-view-product" href="product.html?id=browncoach">VIEW PRODUCT <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+
+        <!-- WINE BAG -->
+        <div class="arrival-card">
+            <div class="arrival-image">
+                <img class="arrival-product-img"
+                     src="assets/images/winecoach.png"
+                     width="1312" height="1199" loading="lazy" decoding="async"
+                     alt="ZERAVANT wine shoulder bag">
+                <img class="arrival-model-img"
+                     src="assets/images/model2.png"
+                     width="1122" height="1402" loading="lazy" decoding="async"
+                     alt="Model carrying the wine ZERAVANT bag">
+
+                <span class="arrival-label">NEW</span>
+
+                <button class="wishlist-btn" type="button" data-wishlist="statement-shoulder-wine"
+                        aria-label="Add Wine Statement Shoulder to wishlist" aria-pressed="false">
+                    ♡
+                </button>
+            </div>
+
+            <div class="arrival-product-details">
+                <h3>Wine Signature Shoulder Bag</h3>
+                <p class="product-description">
+                    A rich statement colour with elegant gold detailing.
+                </p>
+                <div class="product-rating">
+                    <span class="rating-stars">★★★★★</span>
+                    <span class="rating-count">Be the first to review</span>
+                </div>
+                <div class="product-purchase">
+                    <span class="arrival-price">₦100,000</span>
+                    <button class="add-to-bag-btn" type="button" data-add-to-cart="statement-shoulder-wine"
+                            aria-label="Add wine bag to cart">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="1.6"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                            <circle cx="10" cy="21" r="1"/>
+                            <circle cx="18" cy="21" r="1"/>
+                        </svg>
+                    </button>
+                </div>
+                <a class="arrival-view-product" href="product.html?id=winecoach">VIEW PRODUCT <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+
+        <!-- BLACK BAG -->
+        <div class="arrival-card">
+            <div class="arrival-image">
+                <img class="arrival-product-img"
+                     src="assets/images/blackcoach.png"
+                     width="1312" height="1199" loading="lazy" decoding="async"
+                     alt="ZERAVANT black shoulder bag">
+                <img class="arrival-model-img"
+                     src="assets/images/model3.png"
+                     width="1044" height="1507" loading="lazy" decoding="async"
+                     alt="Model carrying the black ZERAVANT bag">
+
+                <span class="arrival-label">NEW</span>
+
+                <button class="wishlist-btn" type="button" data-wishlist="statement-shoulder-black"
+                        aria-label="Add Black Statement Shoulder to wishlist" aria-pressed="false">
+                    ♡
+                </button>
+            </div>
+
+            <div class="arrival-product-details">
+                <h3>Black Signature Shoulder Bag</h3>
+                <p class="product-description">
+                    Understated elegance designed for everyday expression.
+                </p>
+                <div class="product-rating">
+                    <span class="rating-stars">★★★★★</span>
+                    <span class="rating-count">Be the first to review</span>
+                </div>
+                <div class="product-purchase">
+                    <span class="arrival-price">₦100,000</span>
+                    <button class="add-to-bag-btn" type="button" data-add-to-cart="statement-shoulder-black"
+                            aria-label="Add black bag to cart">
+                        <svg viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="1.6"
+                             stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                            <circle cx="10" cy="21" r="1"/>
+                            <circle cx="18" cy="21" r="1"/>
+                        </svg>
+                    </button>
+                </div>
+                <a class="arrival-view-product" href="product.html?id=blackcoach">VIEW PRODUCT <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="arrivals-collection-link">
+        <a href="shop.html?collection=new-arrivals">
+            SHOP THE COLLECTION <span>↗</span>
+        </a>
+    </div>
+
+</section>
+
+
+
+<!-- SHOP BY CATEGORY -->
+<section class="shop-category" id="categories">
+
+    <div class="category-intro">
+        <p class="section-eyebrow">EXPLORE ZERAVANT</p>
+
+        <h2>Find Your<br><span>Signature.</span></h2>
+
+        <p>
+            Distinctive silhouettes, thoughtful details
+            and timeless expressions of personal style.
+        </p>
+
+        <a href="shop.html" class="category-shop-button">
+            SHOP ALL BAGS <span>↗</span>
+        </a>
+    </div>
+
+    <a href="shop.html?style=top-handle#shop-catalogue" class="category-card">
+        <div class="category-image">
+            <img src="assets/images/brownbirkin.jpg"
+                 width="1024" height="1024" loading="lazy" decoding="async"
+                 alt="ZERAVANT deep espresso structured top-handle bag">
+        </div>
+        <div class="category-card-info">
+            <h3>Signature Top-Handle</h3>
+            <span>EXPLORE COLLECTION ↗</span>
+        </div>
+    </a>
+
+    <a href="shop.html?style=shoulder#shop-catalogue" class="category-card">
+        <div class="category-image">
+            <img src="assets/images/winecoach.png"
+                 width="1312" height="1199" loading="lazy" decoding="async"
+                 alt="ZERAVANT burgundy statement shoulder bag">
+        </div>
+        <div class="category-card-info">
+            <h3>Statement Shoulder</h3>
+            <span>EXPLORE COLLECTION ↗</span>
+        </div>
+    </a>
+
+</section>
+
+
+<!-- ZERAVANT BRAND STORY -->
+<section class="brand-story" id="brand-story">
+
+    <div class="story-image">
+        <img src="assets/images/zeravant-story.png"
+             width="1672" height="941" loading="lazy" decoding="async"
+             alt="ZERAVANT luxury fashion campaign">
+    </div>
+
+    <div class="story-content">
+        <p class="story-eyebrow">THE ZERAVANT STORY</p>
+
+        <h2>Crafted for a Life<br>of <span>Distinction.</span></h2>
+
+        <p class="story-description">
+            ZERAVANT creates distinctive handbags that transcend trends —
+            thoughtfully designed, meticulously crafted, and made to
+            accompany you through life's most meaningful moments.
+        </p>
+
+        <a href="about.html" class="story-button">
+            Discover Our Story <span>↗</span>
+        </a>
+
+        <span class="story-watermark">Z</span>
+    </div>
+
+</section>
+
+
+<!-- SIGNATURE COLLECTION -->
+<section class="signature-banner">
+
+    <div class="signature-banner-content">
+        <p class="signature-eyebrow">THE SIGNATURE COLLECTION</p>
+
+        <h2>Modern Classics.</h2>
+
+        <p class="signature-description">
+            Defined by graceful structure and distinctive details,
+            our signature top-handle collection celebrates timeless
+            design and the art of refined craftsmanship.
+        </p>
+
+        <div class="signature-action">
+            <a href="shop.html?style=top-handle#shop-catalogue" class="signature-button">
+                EXPLORE COLLECTION <span>↗</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="signature-banner-image">
+        <img src="assets/images/pinkbirkin.png"
+             width="1312" height="1199" loading="lazy" decoding="async"
+             alt="ZERAVANT pink structured signature top-handle handbag">
+    </div>
+
+</section>
+
+<!-- THE ZERAVANT EXPERIENCE -->
+<section class="zeravant-experience">
+
+    <div class="experience-heading">
+        <p>THE ZERAVANT DIFFERENCE</p>
+        <h2>More Than a Handbag.</h2>
+    </div>
+
+    <div class="experience-grid">
+
+        <div class="experience-item">
+            <div class="experience-icon">
+                <i data-lucide="gem"></i>
+            </div>
+            <h3>Distinctive Design</h3>
+            <p>Recognisable silhouettes created to express individual style.</p>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-icon">
+                <i data-lucide="sparkles"></i>
+            </div>
+            <h3>Thoughtful Details</h3>
+            <p>Considered finishing touches that make every design memorable.</p>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-icon">
+                <i data-lucide="layers"></i>
+            </div>
+            <h3>Timeless Expression</h3>
+            <p>Classic forms designed to complement changing moments and personal style.</p>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-icon">
+                <i data-lucide="heart"></i>
+            </div>
+            <h3>Made with Intention</h3>
+            <p>A thoughtful approach to design, detail and everyday elegance.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ZERAVANT NEWSLETTER -->
+<section class="zeravant-newsletter">
+
+    <div class="newsletter-content">
+        <p class="newsletter-eyebrow">STAY CONNECTED</p>
+
+        <h2>A World of <span>ZERAVANT.</span></h2>
+
+        <p class="newsletter-description">
+            Be the first to discover new collections, brand stories
+            and exclusive updates from ZERAVANT.
+        </p>
+
+        <form class="newsletter-form" action="https://formspree.io/f/xqpbgylp" method="post">
+            <input
+                type="email"
+                name="email"
+                placeholder="Enter your email address"
+                aria-label="Your email address"
+                required
+            >
+
+            <button type="submit">SUBSCRIBE ↗</button>
+        </form>
+
+        <p class="newsletter-note">
+            Sign up for collection, brand and exclusive updates from ZERAVANT.
+        </p>
+        <p class="newsletter-status" role="status" aria-live="polite"></p>
+    </div>
+
+</section>
+
+
+<!-- ZERAVANT FOOTER -->
+<footer class="zeravant-footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">ZERAVANT</a>
+            <p>
+                Distinctive handbags. Timeless expression.
+                Discover the art of carrying elegance.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop All Bags</a>
+            <a href="shop.html?style=top-handle#shop-catalogue">Signature Top-Handle</a>
+            <a href="shop.html?style=shoulder#shop-catalogue">Statement Shoulder</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>THE BRAND</h3>
+            <a href="about.html">Our Story</a>
+            <a href="categories.html">Our Collections</a>
+        </div>
+
+        <div class="footer-column" id="contact">
+            <h3>ASSISTANCE</h3>
+            <a href="contact.html#contact-details">Contact Us</a>
+            <a href="shipping.html">Shipping Information</a>
+            <a href="returns.html">Returns & Exchanges</a>
+            <a href="contact.html#faq">FAQs</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ZERAVANT. ALL RIGHTS RESERVED.</p>
+        <p>THE ART OF CARRYING ELEGANCE.</p>
+    </div>
+
+</footer>
+
+
+</main>
+
+
+    <script src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
+
+</html>

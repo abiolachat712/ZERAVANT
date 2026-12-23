@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with ZERAVANT for questions about our collections, orders or the brand.">
+    <title>Contact ZERAVANT | We're Here to Help</title>
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="announcement-bar">
+        <p>DISCOVER THE WORLD OF ZERAVANT</p>
+    </div>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">ZERAVANT</a>
+
+        <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+            <div class="nav-side nav-left">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="categories.html">Categories</a>
+            </div>
+            <div class="nav-side nav-right">
+                <a href="about.html">About</a>
+                <a href="wishlist.html">Wishlist</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+
+        <div class="header-actions">
+            <button class="search-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-4-4"></path>
+                </svg>
+            </button>
+            <a href="wishlist.html" class="wishlist-button" aria-label="Wishlist and favourites">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"></path>
+                </svg>
+            </a>
+            <a href="cart.html" class="bag-button" aria-label="Shopping bag, 0 items">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 8h14l1 13H4L5 8Z"></path>
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+                </svg>
+                <span class="bag-count" aria-hidden="true" hidden>0</span>
+                <span class="bag-label">Bag (0)</span>
+            </a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-hero" aria-labelledby="contact-hero-title">
+            <p class="contact-eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+            <h1 id="contact-hero-title">We're Here to <span>Help.</span></h1>
+            <p class="contact-hero-description">Whether you have a question about a collection, an order or simply wish to connect with us, we're here to assist.</p>
+        </section>
+
+        <section class="contact-details" id="contact-details" aria-labelledby="contact-details-title">
+            <div class="contact-section-heading">
+                <p class="contact-eyebrow">PERSONAL ASSISTANCE</p>
+                <h2 id="contact-details-title">A Conversation Starts <span>Here.</span></h2>
+                <p>Choose the topic that best describes what you need. We look forward to hearing from you.</p>
+            </div>
+
+            <!-- EDITABLE CONTACT PLACEHOLDERS (do not display until verified):
+                 customerCare: "[ADD VERIFIED CUSTOMER CARE CONTACT]"
+                 generalEnquiries: "[ADD VERIFIED GENERAL ENQUIRIES CONTACT]"
+                 orderAssistance: "[ADD VERIFIED ORDER ASSISTANCE CONTACT]"
+            -->
+            <div class="contact-information-grid">
+                <article class="contact-information-card">
+                    <i data-lucide="headphones" aria-hidden="true"></i>
+                    <p class="contact-card-index">01 / CUSTOMER CARE</p>
+                    <h3>Customer Care</h3>
+                    <p>For questions about our collections, product details or your experience with ZERAVANT.</p>
+                </article>
+                <article class="contact-information-card">
+                    <i data-lucide="mail" aria-hidden="true"></i>
+                    <p class="contact-card-index">02 / GENERAL ENQUIRIES</p>
+                    <h3>General Enquiries</h3>
+                    <p>For brand, collaboration or other general enquiries, start a conversation with us on WhatsApp.</p>
+                </article>
+                <article class="contact-information-card">
+                    <i data-lucide="package-check" aria-hidden="true"></i>
+                    <p class="contact-card-index">03 / ORDER ASSISTANCE</p>
+                    <h3>Order Assistance</h3>
+                    <p>For help with an order, message us on WhatsApp and include its reference. Please avoid sharing payment details.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-form-section" aria-labelledby="contact-form-title">
+            <div class="contact-form-intro">
+                <p class="contact-eyebrow">GET IN TOUCH</p>
+                <h2 id="contact-form-title">Tell Us How We Can <span>Help.</span></h2>
+                <p>Share a few details and your message below.</p>
+                <div class="contact-form-note">
+                    <i data-lucide="info" aria-hidden="true"></i>
+                    <p>Your details will be prepared in a WhatsApp message. Review it and press Send to complete your enquiry.</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate>
+                <div class="contact-form-row">
+                    <div class="contact-field">
+                        <label for="contact-name">Full Name</label>
+                        <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="contact-name-error">
+                        <p class="contact-field-error" id="contact-name-error" hidden></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="contact-email">Email Address</label>
+                        <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="contact-email-error">
+                        <p class="contact-field-error" id="contact-email-error" hidden></p>
+                    </div>
+                </div>
+                <div class="contact-field">
+                    <label for="contact-subject">Subject</label>
+                    <input id="contact-subject" name="subject" type="text" required aria-describedby="contact-subject-error">
+                    <p class="contact-field-error" id="contact-subject-error" hidden></p>
+                </div>
+                <div class="contact-field">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="6" required aria-describedby="contact-message-error"></textarea>
+                    <p class="contact-field-error" id="contact-message-error" hidden></p>
+                </div>
+                <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+                <button class="contact-submit-button" type="submit">SEND MESSAGE VIA WHATSAPP <span aria-hidden="true">↗</span></button>
+                <a class="contact-whatsapp-fallback" href="#" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp to send your message</a>
+                <p class="contact-whatsapp-note">Your message will open in WhatsApp. Please review and send it to complete your enquiry.</p>
+            </form>
+        </section>
+
+        <section class="contact-faq" id="faq" aria-labelledby="contact-faq-title">
+            <div class="contact-section-heading">
+                <p class="contact-eyebrow">A LITTLE MORE INFORMATION</p>
+                <h2 id="contact-faq-title">A Few Things You May Be <span>Wondering</span></h2>
+                <p class="contact-faq-intro">We've answered some common questions to make your ZERAVANT experience a little easier.</p>
+            </div>
+            <div class="contact-faq-list">
+                <article class="contact-faq-item" id="faq-ordering">
+                    <h3><button class="contact-faq-question" id="faq-question-ordering" type="button" aria-expanded="false" aria-controls="faq-answer-ordering">
+                        <span>How can I place an order?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-ordering" role="region" aria-labelledby="faq-question-ordering" aria-hidden="true"><div>
+                        <p>Explore the collection and add your selections to your bag, then use checkout to prepare an order enquiry in WhatsApp. Review and send the message; product availability, delivery charges and payment instructions are confirmed manually.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-shipping-coverage">
+                    <h3><button class="contact-faq-question" id="faq-question-shipping-coverage" type="button" aria-expanded="false" aria-controls="faq-answer-shipping-coverage">
+                        <span>Where does ZERAVANT ship?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-shipping-coverage" role="region" aria-labelledby="faq-question-shipping-coverage" aria-hidden="true"><div>
+                        <p>Shipping is currently available within Nigeria only. <a href="shipping.html">Read our Shipping Information</a>.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-shipping-fees">
+                    <h3><button class="contact-faq-question" id="faq-question-shipping-fees" type="button" aria-expanded="false" aria-controls="faq-answer-shipping-fees">
+                        <span>How much does shipping cost?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-shipping-fees" role="region" aria-labelledby="faq-question-shipping-fees" aria-hidden="true"><div>
+                        <p>The charge depends on your delivery location and the applicable courier rate. The exact fee must be displayed before payment. A courier-rate source is not currently connected to online checkout.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-order-processing">
+                    <h3><button class="contact-faq-question" id="faq-question-order-processing" type="button" aria-expanded="false" aria-controls="faq-answer-order-processing">
+                        <span>When will my order be processed?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-order-processing" role="region" aria-labelledby="faq-question-order-processing" aria-hidden="true"><div>
+                        <p>After payment is confirmed, orders are processed within 1–3 business days. Weekends and public holidays are excluded.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-delivery-estimates">
+                    <h3><button class="contact-faq-question" id="faq-question-delivery-estimates" type="button" aria-expanded="false" aria-controls="faq-answer-delivery-estimates">
+                        <span>How long will delivery take?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-delivery-estimates" role="region" aria-labelledby="faq-question-delivery-estimates" aria-hidden="true"><div>
+                        <p>Delivery estimates depend on your destination and the courier. We do not promise a fixed nationwide delivery period. If you are unavailable, the courier will contact you to arrange another delivery attempt, subject to the courier's arrangements.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-order-tracking">
+                    <h3><button class="contact-faq-question" id="faq-question-order-tracking" type="button" aria-expanded="false" aria-controls="faq-answer-order-tracking">
+                        <span>How can I track my order?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-order-tracking" role="region" aria-labelledby="faq-question-order-tracking" aria-hidden="true"><div>
+                        <p>Customers receive an order confirmation and dispatch updates. A tracking number or courier tracking link is provided when available.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-address-change">
+                    <h3><button class="contact-faq-question" id="faq-question-address-change" type="button" aria-expanded="false" aria-controls="faq-answer-address-change">
+                        <span>Can I change my delivery address?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-address-change" role="region" aria-labelledby="faq-question-address-change" aria-hidden="true"><div>
+                        <p>You may request an address change before dispatch by contacting ZERAVANT with your order reference. Changes cannot be guaranteed after dispatch. Any request is handled manually; this website does not have an order-management system.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-payment">
+                    <h3><button class="contact-faq-question" id="faq-question-payment" type="button" aria-expanded="false" aria-controls="faq-answer-payment">
+                        <span>What payment methods are accepted?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-payment" role="region" aria-labelledby="faq-question-payment" aria-hidden="true"><div>
+                        <p>Online payment is not available through this website. Payment instructions are provided manually on WhatsApp after product availability and delivery charges are confirmed.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-returns">
+                    <h3><button class="contact-faq-question" id="faq-question-returns" type="button" aria-expanded="false" aria-controls="faq-answer-returns">
+                        <span>Can I return an item?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-returns" role="region" aria-labelledby="faq-question-returns" aria-hidden="true"><div>
+                        <p>You may request a change-of-mind return within 7 days of delivery. The handbag must be unused, in its original condition and original packaging. This policy does not limit applicable legal rights. <a href="returns.html">Read the full Returns &amp; Exchanges policy</a>.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-return-costs">
+                    <h3><button class="contact-faq-question" id="faq-question-return-costs" type="button" aria-expanded="false" aria-controls="faq-answer-return-costs">
+                        <span>Who pays for return delivery?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-return-costs" role="region" aria-labelledby="faq-question-return-costs" aria-hidden="true"><div>
+                        <p>Customers are responsible for return delivery costs for change-of-mind returns. If a product is damaged, defective or incorrect, contact ZERAVANT to report the issue and receive assistance. For confirmed cases, ZERAVANT covers reasonable return or collection costs.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-exchanges">
+                    <h3><button class="contact-faq-question" id="faq-question-exchanges" type="button" aria-expanded="false" aria-controls="faq-answer-exchanges">
+                        <span>Can I exchange a handbag for another colour?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-exchanges" role="region" aria-labelledby="faq-question-exchanges" aria-hidden="true"><div>
+                        <p>You may request an exchange for another colour of the same handbag style, subject to availability. Exchanges between Statement Shoulder and Signature Top-Handle are not included in this policy.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-refunds">
+                    <h3><button class="contact-faq-question" id="faq-question-refunds" type="button" aria-expanded="false" aria-controls="faq-answer-refunds">
+                        <span>How long do refunds take?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-refunds" role="region" aria-labelledby="faq-question-refunds" aria-hidden="true"><div>
+                        <p>Returned items are inspected before approval. Approved refunds are processed within 2–3 business days after inspection and approval, and sent to the original payment method where possible. Banks or payment providers may take additional time to show the refund.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-handbag-help">
+                    <h3><button class="contact-faq-question" id="faq-question-handbag-help" type="button" aria-expanded="false" aria-controls="faq-answer-handbag-help">
+                        <span>How can I get help choosing a handbag?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-handbag-help" role="region" aria-labelledby="faq-question-handbag-help" aria-hidden="true"><div>
+                        <p>We're happy to help. Contact us through WhatsApp with the style or colour you're considering, and we'll assist you with your enquiry.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-colours">
+                    <h3><button class="contact-faq-question" id="faq-question-colours" type="button" aria-expanded="false" aria-controls="faq-answer-colours">
+                        <span>Are the handbags available in different colours?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-colours" role="region" aria-labelledby="faq-question-colours" aria-hidden="true"><div>
+                        <p>Yes. Our collection features two signature styles, each presented in a selection of colourways. Visit our Shop page to explore currently listed options. Exchanges are for another colour of the same style, subject to availability.</p>
+                    </div></div>
+                </article>
+                <article class="contact-faq-item" id="faq-specific-handbag">
+                    <h3><button class="contact-faq-question" id="faq-question-specific-handbag" type="button" aria-expanded="false" aria-controls="faq-answer-specific-handbag">
+                        <span>Can I enquire about a specific handbag before ordering?</span><span class="contact-faq-indicator" aria-hidden="true"></span>
+                    </button></h3>
+                    <div class="contact-faq-answer" id="faq-answer-specific-handbag" role="region" aria-labelledby="faq-question-specific-handbag" aria-hidden="true"><div>
+                        <p>Absolutely. Visit the product you're interested in, then use the WhatsApp chat button to message us with the handbag details.</p>
+                    </div></div>
+                </article>
+            </div>
+            <div class="contact-faq-closing">
+                <h3>Still have a question?</h3>
+                <p>We're just a message away.</p>
+                <a class="contact-faq-whatsapp" href="https://wa.me/2347086591026" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C8.87 3 3.03 8.82 3.03 15.98c0 2.28.6 4.5 1.74 6.46L3 29l6.75-1.77a13.04 13.04 0 0 0 6.28 1.6h.01c7.16 0 13-5.83 13-12.99A12.91 12.91 0 0 0 25.22 6.6 12.91 12.91 0 0 0 16.04 3Zm0 23.62h-.01c-1.96 0-3.89-.53-5.57-1.54l-.4-.24-4.01 1.05 1.07-3.91-.26-.41a10.78 10.78 0 0 1-1.65-5.59c0-5.97 4.86-10.82 10.84-10.82 2.9 0 5.62 1.13 7.67 3.18a10.76 10.76 0 0 1 3.17 7.67c0 5.98-4.86 10.84-10.85 10.84Zm5.95-8.12c-.33-.16-1.95-.96-2.25-1.07-.3-.11-.52-.16-.74.16-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.16-1.39-.51-2.64-1.63-.98-.87-1.64-1.95-1.83-2.28-.19-.33-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.11-.22.06-.41-.03-.57-.08-.16-.74-1.78-1.01-2.43-.26-.64-.53-.55-.73-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.71s1.17 3.15 1.33 3.37c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.87.69.79.25 1.51.22 2.08.13.63-.09 1.95-.8 2.22-1.57.28-.77.28-1.43.2-1.57-.08-.14-.3-.22-.63-.38Z"/></svg>
+                    <span>Chat with Us on WhatsApp</span><span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="zeravant-footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">ZERAVANT</a>
+                <p>
+                    Distinctive handbags. Timeless expression.
+                    Discover the art of carrying elegance.
+                </p>
+            </div>
+            <div class="footer-column">
+                <h3>EXPLORE</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop All Bags</a>
+                <a href="shop.html?style=top-handle#shop-catalogue">Signature Top-Handle</a>
+                <a href="shop.html?style=shoulder#shop-catalogue">Statement Shoulder</a>
+            </div>
+            <div class="footer-column">
+                <h3>THE BRAND</h3>
+                <a href="about.html">Our Story</a>
+                <a href="categories.html">Our Collections</a>
+            </div>
+            <div class="footer-column">
+                <h3>ASSISTANCE</h3>
+                <a href="contact.html#contact-details">Contact Us</a>
+                <a href="shipping.html">Shipping Information</a>
+                <a href="returns.html">Returns &amp; Exchanges</a>
+                <a href="contact.html#faq">FAQs</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ZERAVANT. ALL RIGHTS RESERVED.</p>
+            <p>THE ART OF CARRYING ELEGANCE.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@1.94.0/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
